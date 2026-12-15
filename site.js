@@ -56,6 +56,26 @@ for (const inp of document.querySelectorAll('input[data-ara]')) {
 }
 
 }
+{
+  let istem = null;
+  const pen = document.getElementById('kurpen');
+  const bil = document.querySelector('.bildirim');
+  const goster = t => { if (!bil) return; bil.textContent = t; bil.hidden = false; clearTimeout(goster.z); goster.z = setTimeout(() => { bil.hidden = true; }, 2600); };
+  const kurulu = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (kurulu()) for (const b of document.querySelectorAll('[data-kur]')) b.hidden = true;
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); istem = e; });
+  addEventListener('appinstalled', () => { istem = null; for (const b of document.querySelectorAll('[data-kur]')) b.hidden = true; goster('Atlas ana ekrana eklendi.'); });
+  for (const b of document.querySelectorAll('[data-kur]')) b.addEventListener('click', async () => {
+    if (istem) { istem.prompt(); try { await istem.userChoice; } catch (_) {} istem = null; return; }
+    if (pen && pen.showModal) pen.showModal();
+  });
+  for (const b of document.querySelectorAll('[data-paylas]')) b.addEventListener('click', async () => {
+    const veri = { title: document.title, text: 'Beden ve Ruh Atlası: sağlık, hastalık ve ruh sağlığı sosyolojisi için kaynak haritası', url: location.href };
+    if (navigator.share) { try { await navigator.share(veri); } catch (_) {} return; }
+    try { await navigator.clipboard.writeText(location.href); goster('Bağlantı kopyalandı.'); }
+    catch (_) { prompt('Bağlantıyı kopyalayın:', location.href); }
+  });
+}
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }

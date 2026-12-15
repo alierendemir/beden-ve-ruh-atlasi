@@ -22,9 +22,24 @@
 <header class="top">
  <div class="wrap bar">
   <a class="brand" href="index.html"><span>Beden ve Ruh Atlası</span></a>
-  <nav class="nav scroll" aria-label="Ana menü"><a href="index.html">Atlas</a><a href="eserler.html">Eserler</a><a href="kavramlar.html">Kavramlar</a><a href="kuramcilar.html">Kuramcılar</a><a href="zaman.html">Zaman</a><a href="harita.html" aria-current=page>Harita</a><a href="hakkinda.html">Hakkında</a></nav>
+  <nav class="nav" aria-label="Ana menü"><a href="index.html">Atlas</a><a href="eserler.html">Eserler</a><a href="kavramlar.html">Kavramlar</a><a href="kuramcilar.html">Kuramcılar</a><a href="zaman.html">Zaman</a><a href="harita.html" aria-current=page>Harita</a><a href="hakkinda.html">Hakkında</a></nav>
+  <div class="eylem">
+   <button type="button" class="eb-btn" data-kur><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg><span>İndir</span></button>
+   <button type="button" class="eb-btn" data-paylas><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v8h14v-8"/></svg><span>Paylaş</span></button>
+  </div>
  </div>
 </header>
+<nav class="tabbar" aria-label="Uygulama menüsü"><a href="index.html"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="6" r="3"/><path d="M7 21v-6a5 5 0 0 1 10 0v6"/></svg><span>Atlas</span></a><a href="eserler.html"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg><span>Eserler</span></a><a href="kavramlar.html"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.3 11l7.4-3.8M8.3 13l7.4 3.8"/></svg><span>Kavramlar</span></a><a href="harita.html" aria-current=page><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span>Harita</span></a><a href="kuramcilar.html"><svg class="ik" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20a6 6 0 0 1 12 0M14 20a4.5 4.5 0 0 1 7 0"/></svg><span>Kuramcılar</span></a></nav>
+<dialog class="kurpen" id="kurpen" aria-labelledby="kurbas">
+ <h2 id="kurbas">Atlası telefona kur</h2>
+ <p>Kurulduğunda atlas ana ekranda kendi simgesiyle açılır ve internet olmadan da çalışır.</p>
+ <h3>iPhone ve iPad</h3>
+ <ol><li>Bu sayfayı Safari'de açın.</li><li>Alttaki <strong>Paylaş</strong> düğmesine dokunun.</li><li><strong>Ana Ekrana Ekle</strong> seçeneğini seçip <strong>Ekle</strong>'ye dokunun.</li></ol>
+ <h3>Android</h3>
+ <ol><li>Bu sayfayı Chrome'da açın.</li><li>Sağ üstteki üç nokta menüsünü açın.</li><li><strong>Uygulamayı yükle</strong> ya da <strong>Ana ekrana ekle</strong> seçeneğine dokunun.</li></ol>
+ <form method="dialog"><button class="kapat">Tamam</button></form>
+</dialog>
+<div class="bildirim" role="status" aria-live="polite" hidden></div>
 <main id="icerik">
 <section class="phead"><div class="wrap"><h1>Kavram haritası</h1>
 <p class="lead">35 kavram ve aralarındaki 33 bağlantı. Kutuların rengi bölümü gösterir. Tanımlara haritanın altındaki bağlantı listesinden ulaşabilirsiniz. Üst sıralarda tıp ve kurum eleştirisi, alt sıralarda eşitsizlik, beden ve terapi kültürü yer alır.</p></div></section>
@@ -33,6 +48,7 @@
 </main>
 <footer class="foot">
  <div class="wrap">
+  <nav class="fnav" aria-label="Tüm sayfalar"><a href="index.html">Atlas</a><a href="eserler.html">Eserler</a><a href="kavramlar.html">Kavramlar</a><a href="kuramcilar.html">Kuramcılar</a><a href="zaman.html">Zaman</a><a href="harita.html" aria-current=page>Harita</a><a href="hakkinda.html">Hakkında</a></nav>
   <p><strong>Beden ve Ruh Atlası</strong> · Sağlık, hastalık ve ruh sağlığı sosyolojisi için kaynak haritası</p>
   <p>Hazırlayan: Ali Eren Demir. Her künye yayıncı, DOI kaydı, OpenAlex ya da kütüphane kataloğuyla karşılaştırılmıştır. Özetler sitenin kendi metnidir. Ayrıntılar <a href="hakkinda.html">Hakkında</a> sayfasında.</p>
  </div>
